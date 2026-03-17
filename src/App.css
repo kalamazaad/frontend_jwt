@@ -1,0 +1,59 @@
+.app{
+  height: 100%;
+  background: black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.app .signin,
+.app .signup{
+  width: 400px;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction:column;
+  gap:10px;
+}
+.app .signin input,
+.app .signup input{
+  height: 30px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  padding: 5px;
+}
+.app .signin button,
+.app .signup button{
+  height: 35px;
+  background: #42ed56;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.app .signin button:hover,
+.app .signup button:hover{
+  background: #10ba6b;
+}
+.app .signin label,
+.app .signin p label,
+.app .signup p label{
+  cursor:pointer;
+  color: blue;
+  font-weight: 600;
+}
+.app .signin .error,
+.app .signup .error{
+  border:1px solid red;
+}
+.app .signin label{
+  text-align: right;
+}
+.app .signin .captcha{
+  display: flex;
+  gap:10px;
+  align-items: center;
+}
+.app .signin .captcha img{
+  cursor: pointer;
+}

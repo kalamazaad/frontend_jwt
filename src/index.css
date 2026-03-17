@@ -1,0 +1,12 @@
+html, body{
+  margin:0;
+  height:100%;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  font-size: 10pt;
+}
+#root{
+  height:100%;
+}
+:focus{
+  outline: none;
+}
